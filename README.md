@@ -11,6 +11,22 @@
 curl -fsSL https://raw.githubusercontent.com/fafsfafaf/srvinfo/master/srvinfo.sh | bash
 ```
 
+## Demo
+
+Recorded with [asciinema](https://asciinema.org/). View it locally:
+
+```bash
+# install asciinema if needed: pip install asciinema
+asciinema play demo.cast
+```
+
+Or upload to asciinema.org for an embeddable badge:
+
+```bash
+asciinema auth      # one-time, opens browser
+asciinema upload demo.cast
+```
+
 ## Why
 
 `neofetch` is for desktops with anime ASCII art. `srvinfo` is for servers — it tells you what you actually want when you SSH in:

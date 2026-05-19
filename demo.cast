@@ -1,0 +1,7 @@
+{"version": 2, "width": 80, "height": 24, "timestamp": 1779202724, "idle_time_limit": 1.5, "env": {"SHELL": "/bin/bash", "TERM": "xterm"}, "title": "srvinfo — single-file bash tool · github.com/fafsfafaf/srvinfo"}
+[0.742881, "o", "\r\n\u001b[35m ╭───────────────────────────────────────────────────────────╮\u001b[0m\r\n\u001b[35m │\u001b[0m  \u001b[1msrvinfo\u001b[0m · srv824470 · \u001b[2mUbuntu 24.04.3 LTS\u001b[0m\r\n\u001b[35m ╰───────────────────────────────────────────────────────────╯\u001b[0m\r\n\r\n"]
+[0.743901, "o", "  \u001b[1mOS            \u001b[0m Ubuntu 24.04.3 LTS · 6.8.0-86-generic (x86_64)\r\n  \u001b[1mUptime        \u001b[0m 29 weeks, 2 days, 17 hours, 16 minutes · load 0.02, 0.14, 0.14\r\n  \u001b[1mUsers         \u001b[0m 2 logged in\r\n  \u001b[1mCPU           \u001b[0m AMD EPYC 9354P 32-Core Processor (4 cores)\r\n"]
+[0.748006, "o", "  \u001b[1mMemory        \u001b[0m 3.2 GB / 15.6 GB (\u001b[36m20%\u001b[0m)\r\n"]
+[0.752458, "o", "  \u001b[1mDisk /        \u001b[0m 30.9 GB / 192.7 GB (\u001b[36m16%\u001b[0m)\r\n"]
+[0.752509, "o", "  \u001b[1mNetwork       \u001b[0m \u001b[32m147.93.63.150\u001b[0m · ?\r\n  \u001b[1mLocation      \u001b[0m ?, ?\r\n  \u001b[1mVirt          \u001b[0m kvm\r\n  \u001b[1mServices      \u001b[0m 25 running\r\n"]
+[0.752536, "o", "  \u001b[1mListening     \u001b[0m 22,53,80,443,1488,2222,3456,5005,5678,6010\r\n  \u001b[1mLast upgrade  \u001b[0m 2025-08-30  06:31:06\r\n\r\n"]
